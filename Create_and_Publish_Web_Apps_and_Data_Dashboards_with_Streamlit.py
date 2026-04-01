@@ -17,3 +17,6 @@ Enjoy it!
 st.write(df)
 st.line_chart(df)
 st.area_chart(df)
+
+my_slider = st.slider('Celsius')
+st.write(my_slider,'°C in Farenheit is',my_slider*9/5+32,'°F')
